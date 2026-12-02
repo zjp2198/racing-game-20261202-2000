@@ -1,0 +1,42 @@
+/* EMBERLINE GP — page chrome. The game itself is drawn on the canvas;
+   this stylesheet only centers it and keeps the page dark. */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #14101c;
+  height: 100%;
+  overflow: hidden;
+}
+
+#stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  width: 100vw;
+}
+
+#game {
+  display: block;
+  max-width: 100vw;
+  max-height: 100vh;
+  width: auto;
+  height: auto;
+  background: #1c1420;
+  box-shadow: 0 0 60px rgba(255, 90, 31, 0.25);
+}
+
+/* Self-test / error collectors: invisible in normal play, readable by
+   headless checks through the DOM. */
+#selftest,
+#page-errors {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  color: #fff;
+  font: 12px monospace;
+}
